@@ -1,6 +1,6 @@
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-        int[] freq = new int[nums.length];
+                  int[] freq = new int[nums.length];
         int[] ans = new int[k];
 
         for(int i = 0; i < nums.length; i++) {
@@ -32,6 +32,5 @@ class Solution {
         }
 
         return ans;
-
     }
 }
